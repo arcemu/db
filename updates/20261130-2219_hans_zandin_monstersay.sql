@@ -1,0 +1,3 @@
+UPDATE creature_spawns SET movetype = 2 WHERE entry = 2396;
+
+REPLACE INTO `npc_monstersay` (`entry`, `event`, `chance`, `language`, `type`, `monstername`, `text0`, `text1`, `text2`, `text3`, `text4`) VALUES (2396, 1, 12, 0, 12, 'Hans Zandin', 'I spent my whole life caring for these trees. Pruning and nurturing them... only fitting that they have joined me in death.', 'This orchard is now as barren and lifeless as my rotting shell. Once these trees bloomed with fruit but now there is only rot.', 'My trees.... they have withered up and died just like me.', NULL, NULL);
