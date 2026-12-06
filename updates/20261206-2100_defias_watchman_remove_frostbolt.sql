@@ -1,0 +1,1 @@
+DELETE FROM ai_agents WHERE entry = 1725 and spell = 205;
