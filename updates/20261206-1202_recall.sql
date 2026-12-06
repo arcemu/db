@@ -1,0 +1,2 @@
+INSERT INTO `recall` (`id`, `name`, `MapId`, `positionX`, `positionY`, `positionZ`, `Orientation`) VALUES (802, 'IronforgeAirport', 0, -4789, -1691, 504, 0);
+INSERT INTO `recall` (`id`, `name`, `MapId`, `positionX`, `positionY`, `positionZ`, `Orientation`) VALUES (801, 'OldIronforge', 0, -4818, -973, 465, 0);
