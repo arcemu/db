@@ -1,0 +1,1 @@
+Note: use wow addon RemorseView to display icons of the custom items.
